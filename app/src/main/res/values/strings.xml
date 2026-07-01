@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Book Library</string>
+    <string name="book_list_title">წიგნების კატალოგი</string>
+    <string name="add_edit_book_title">წიგნის დამატება / რედაქტირება</string>
+    <string name="empty_list">ჯერ არ არის დამატებული წიგნები.\nმენიუდან დაამატეთ ახალი წიგნი.</string>
+    <string name="search">ძებნა</string>
+    <string name="search_hint">სათაური ან ავტორი…</string>
+    <string name="add_book">დამატება</string>
+    <string name="sort">სორტირება</string>
+    <string name="sort_by_title">სათაურით</string>
+    <string name="sort_by_author">ავტორით</string>
+    <string name="sort_by_year">წლით</string>
+    <string name="about">შესახებ</string>
+    <string name="about_title">Book Library</string>
+    <string name="about_message">ფინალური პროექტი — MVVM + Room + Navigation Component + DataStore.\nKotlin, ViewBinding (findViewById-ის გარეშე).</string>
+    <string name="delete">წაშლა</string>
+    <string name="delete_book_title">წიგნის წაშლა</string>
+    <string name="delete_book_message">ნამდვილად გსურთ „%1$s“-ის წაშლა?</string>
+    <string name="book_deleted">წიგნი წაიშალა</string>
+    <string name="cancel">გაუქმება</string>
+    <string name="save">შენახვა</string>
+    <string name="ok">OK</string>
+    <string name="hint_title">სათაური</string>
+    <string name="hint_author">ავტორი</string>
+    <string name="hint_genre">ჟანრი</string>
+    <string name="hint_year">წელი</string>
+    <string name="is_read">ნაკითხია</string>
+</resources>
